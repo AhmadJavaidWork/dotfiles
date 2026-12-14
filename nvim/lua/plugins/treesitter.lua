@@ -7,6 +7,7 @@ return {
 		local treesitter = require("nvim-treesitter")
 		treesitter.install({
 			"go",
+			"templ",
 			"typescript",
 			"json",
 			"javascript",

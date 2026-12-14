@@ -12,6 +12,7 @@ return {
 				json = { "prettierd", "prettier", stop_after_first = true },
 				zig = { "zigfmt" },
 				go = { "gofmt" },
+				templ = { "templ" },
 				c = { "clang_format" },
 				cpp = { "clang_format" },
 				cuda = { "clang_format" },

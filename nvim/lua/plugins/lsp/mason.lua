@@ -30,6 +30,7 @@ return {
 					"cssls",
 					"pyright",
 					"clangd",
+					"templ",
 				},
 			})
 		end,
