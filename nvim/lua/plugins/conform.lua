@@ -16,6 +16,7 @@ return {
 				c = { "clang_format" },
 				cpp = { "clang_format" },
 				cuda = { "clang_format" },
+				sql = { "sleek" },
 				["_"] = { "trim_whitespace" },
 			},
 
